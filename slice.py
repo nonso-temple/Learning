@@ -23,7 +23,6 @@ print(s[-12])
 # Question 3: slice the string from index 3 and stop at index 7 using step 2
 print (s[3:7:2])
 
-# Question 4: slice the index from index 2 and stop at the last index using step 3
 print (s[2:12:3])
 
 # Question 5: slice the string from index 0 to the last index using step 2
